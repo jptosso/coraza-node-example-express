@@ -1,0 +1,29 @@
+{
+  "name": "coraza-node-example-express",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live Express demo for @coraza/express — OWASP Coraza WAF + CoreRuleSet in a Node.js app. Deployed at coraza-node-express-app.vercel.app.",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc -p .",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@coraza/core": "^0.1.0-preview.0",
+    "@coraza/coreruleset": "^0.1.0-preview.0",
+    "@coraza/express": "^0.1.0-preview.0",
+    "express": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.7.5",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
